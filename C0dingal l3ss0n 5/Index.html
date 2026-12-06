@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Astronaut Mission Log</title>
+  <style>
+    body {
+      font-family: 'Courier New', monospace;
+      background-color: #0b0d17;
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    header {
+      background-color: #1b2735;
+      padding: 25px;
+      border-bottom: 3px solid #00d4ff;
+    }
+
+    h1 {
+      color: #00d4ff;
+      margin: 0;
+    }
+
+    .container {
+      width: 85%;
+      max-width: 700px;
+      margin: 20px auto;
+    }
+
+    .profile-box, .log-entry {
+      background-color: #161b29;
+      border: 1px solid #2e3b55;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    .log-entry {
+      border-left: 5px solid #00d4ff;
+    }
+
+    .date {
+      color: #ffcc00;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #2e3b55;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #00d4ff;
+      color: #0b0d17;
+    }
+
+    footer {
+      background-color: #1b2735;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 14px;
+      color: #aaaaaa;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🚀 ASTRONAUT MISSION LOG</h1>
+    <p>Spacecraft: Odyssey-7 | Destination: Mars Orbit</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Astronaut Profile -->
+    <section class="profile-box">
+      <h2>👨‍🚀 Crew Member Details</h2>
+      <table>
+        <tr>
+          <th>Commander Name</th>
+          <td>[Mateo]</td>
+        </tr>
+        <tr>
+          <th>Mission ID</th>
+          <td>MARS-2026-X</td>
+        </tr>
+        <tr>
+          <th>Current Status</th>
+          <td>In Orbit – All Systems Normal</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Mission Log Entries -->
+    <section class="log-entry">
+      <p class="date">LOG ENTRY #001 | DAY 1 - LAUNCH</p>
+      <h3>Liftoff from Earth</h3>
+      <p>
+        Engines ignited at 08:00 hours. We cleared Earth's atmosphere smoothly and entered low orbit. Zero-gravity feels amazing!
+      </p>
+    </section>
+
+    <section class="log-entry">
+      <p class="date">LOG ENTRY #002 | DAY 45 - DEEP SPACE</p>
+      <h3>Passing the Moon</h3>
+      <p>
+        Checked solar panels and oxygen levels today. Everything is working at 100%. We spotted a meteor shower through the observation deck.
+      </p>
+    </section>
+
+    <section class="log-entry">
+      <p class="date">LOG ENTRY #003 | DAY 180 - ARRIVAL</p>
+      <h3>Entering Mars Orbit</h3>
+      <p>
+        The Red Planet is right outside our window! Preparing the rover for landing tomorrow morning.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Transmission End | Logged by Commander Mateo</p>
+  </footer>
+
+</body>
+</html>
